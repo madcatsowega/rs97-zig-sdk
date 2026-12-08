@@ -1,0 +1,6 @@
+.zig-cache/
+zig-out/
+.sysroot-retrofw-2.3/
+*.opk
+*.tar.gz
+.rs97_tmp_*.o
