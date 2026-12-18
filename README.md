@@ -115,3 +115,9 @@ rs97-zig-sdk/
 
 ## License
 SDK code, tools, examples, and documentation are licensed under the **MIT License** (`LICENSE`). The optional pre-built RetroFW 2.3+ sysroot release bundle contains headers and link stubs from upstream open-source components (uClibc-ng LGPL, SDL2 zlib, GCC libstdc++ GPL-with-runtime-exception, FreeType, libpng, zlib) under their respective licenses.
+
+---
+
+## About This Project
+
+This is a personal hobby project built for my own RS-97 Plus using AI-assisted workflows, with all features and builds tested on real hardware. I'm sharing it as-is in case others find it useful, but I'm not accepting pull requests or providing ongoing support / issue triage. Feel free to fork the repository and adapt it however you like!
